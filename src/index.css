@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+  }
+
+  /* Mobile-first base font, scales up on larger screens */
+  body {
+    @apply font-nunito bg-game-bg text-game-text;
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  @media (min-width: 640px) {
+    body {
+      font-size: 1.25rem;
+      line-height: 1.75rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    body {
+      font-size: 1.5rem;
+      line-height: 2rem;
+    }
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-nunito font-extrabold;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-game-text font-bold rounded-4xl px-5 py-3 sm:px-8 sm:py-4
+           text-base sm:text-game-base
+           shadow-card hover:shadow-card-hover hover:bg-primary-dark
+           transition-all duration-200 active:scale-95 cursor-pointer;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-white font-bold rounded-4xl px-5 py-3 sm:px-8 sm:py-4
+           text-base sm:text-game-base
+           shadow-card hover:shadow-card-hover hover:bg-secondary-dark
+           transition-all duration-200 active:scale-95 cursor-pointer;
+  }
+
+  /* Base letter card — sizes applied per-component with responsive classes */
+  .letter-card {
+    @apply bg-white rounded-2xl sm:rounded-3xl shadow-letter font-extrabold
+           flex items-center justify-center cursor-grab
+           border-4 border-transparent
+           transition-all duration-150 select-none;
+  }
+
+  .letter-card:hover {
+    @apply shadow-letter-hover border-primary scale-105;
+  }
+
+  .letter-card:active {
+    @apply scale-95;
+  }
+
+  .drop-zone {
+    @apply rounded-2xl sm:rounded-3xl border-4 border-dashed border-secondary/40 bg-secondary/5
+           flex items-center justify-center transition-all duration-200;
+  }
+
+  .drop-zone.over {
+    @apply border-secondary bg-secondary/10 scale-105;
+  }
+
+  .drop-zone.correct {
+    @apply border-success bg-success/10;
+  }
+
+  .drop-zone.incorrect {
+    @apply border-accent bg-accent/10;
+  }
+
+  .game-card-menu {
+    @apply bg-white rounded-3xl sm:rounded-4xl shadow-card hover:shadow-card-hover
+           transition-all duration-200 hover:scale-105 cursor-pointer active:scale-95
+           p-4 sm:p-8 flex flex-col items-center gap-2 sm:gap-4;
+  }
+}
