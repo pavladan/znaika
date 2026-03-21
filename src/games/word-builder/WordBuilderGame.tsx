@@ -6,6 +6,10 @@ import {
   useDraggable,
   useDroppable,
   DragOverlay,
+  MouseSensor,
+  TouchSensor,
+  useSensor,
+  useSensors,
 } from '@dnd-kit/core'
 import { motion, AnimatePresence } from 'framer-motion'
 import GameLayout from '@/components/GameLayout'
@@ -96,6 +100,11 @@ interface Props {
 }
 
 export default function WordBuilderGame({ game }: Props) {
+  const sensors = useSensors(
+    useSensor(MouseSensor, { activationConstraint: { distance: 8 } }),
+    useSensor(TouchSensor, { activationConstraint: { delay: 200, tolerance: 5 } })
+  )
+
   const rounds = useMemo(() => pickRandom(SHORT_WORDS, TOTAL_ROUNDS), [])
   const [roundIndex, setRoundIndex] = useState(0)
   const [score, setScore] = useState(0)
@@ -201,7 +210,7 @@ export default function WordBuilderGame({ game }: Props) {
       isComplete={isComplete}
       onRestart={restart}
     >
-      <DndContext onDragStart={handleDragStart} onDragEnd={handleDragEnd}>
+      <DndContext sensors={sensors} onDragStart={handleDragStart} onDragEnd={handleDragEnd}>
         <div className="flex flex-col items-center gap-5 sm:gap-8 md:gap-10 w-full max-w-3xl">
           <div className="text-sm sm:text-game-base font-bold text-gray-500 text-center">
             Нажми на буквы или перетащи их, чтобы собрать слово:

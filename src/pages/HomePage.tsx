@@ -1,5 +1,5 @@
-import { useState, useEffect } from 'react'
-import { useNavigate, useSearchParams } from 'react-router-dom'
+import { useEffect, useState } from 'react'
+import { useNavigate, useLocation } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import Logo from '@/components/Logo'
 import GameCard from '@/components/GameCard'
@@ -9,14 +9,18 @@ import { ALPHABET, loadProgress, countDone, AlphabetProgress } from '@/data/alph
 type Tab = 'games' | 'alphabet'
 
 export default function HomePage() {
-  const [searchParams] = useSearchParams()
-  const initialTab = searchParams.get('tab') === 'alphabet' ? 'alphabet' : 'games'
-  const [activeTab, setActiveTab] = useState<Tab>(initialTab)
+  const location = useLocation()
+  const navigate = useNavigate()
+  const activeTab: Tab = location.pathname === '/learn-alphabet' ? 'alphabet' : 'games'
   const [progress, setProgress] = useState<AlphabetProgress>({})
 
   useEffect(() => {
     setProgress(loadProgress())
   }, [])
+
+  const handleTabChange = (tab: Tab) => {
+    navigate(tab === 'alphabet' ? '/learn-alphabet' : '/')
+  }
 
   return (
     <div className="min-h-screen bg-game-bg flex flex-col">
@@ -53,7 +57,7 @@ export default function HomePage() {
           ].map(tab => (
             <button
               key={tab.id}
-              onClick={() => setActiveTab(tab.id)}
+              onClick={() => handleTabChange(tab.id)}
               className="relative flex-1 flex items-center justify-center gap-2 py-3 sm:py-4
                          font-extrabold text-sm sm:text-game-base transition-all duration-200"
               style={{
