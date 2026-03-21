@@ -122,7 +122,7 @@ export default function HomePage() {
   )
 }
 
-function AlphabetGrid({ progress }: { progress: AlphabetProgress }) {
+function AlphabetGrid({ }: { progress: AlphabetProgress }) {
   const navigate = useNavigate()
 
   return (
