@@ -27,8 +27,19 @@ export const WORDS: WordItem[] = [
   { id: 'd3', word: 'ДЫНЯ', syllables: ['ДЫ', 'НЯ'], letter: 'Д', image: '🍈', category: 'food' },
 
   // Е
-  { id: 'e1', word: 'ЁЖ', syllables: ['ЁЖ'], letter: 'Е', image: '🦔', category: 'animals' },
-  { id: 'e2', word: 'ЕЛЬ', syllables: ['ЕЛЬ'], letter: 'Е', image: '🌲', category: 'nature' },
+  { id: 'e1', word: 'ЕЛЬ', syllables: ['ЕЛЬ'], letter: 'Е', image: '🌲', category: 'nature' },
+  { id: 'e2', word: 'ЕНОТ', syllables: ['Е', 'НОТ'], letter: 'Е', image: '🦝', category: 'animals' },
+  { id: 'e3', word: 'ЕЖЕВИКА', syllables: ['Е', 'ЖЕ', 'ВИ', 'КА'], letter: 'Е', image: '🫐', category: 'food' },
+
+  // Ё
+  { id: 'yo1', word: 'ЁЖ', syllables: ['ЁЖ'], letter: 'Ё', image: '🦔', category: 'animals' },
+  { id: 'yo2', word: 'ЁЛКА', syllables: ['ЁЛ', 'КА'], letter: 'Ё', image: '🎄', category: 'nature' },
+  { id: 'yo3', word: 'ЁРШ', syllables: ['ЁРШ'], letter: 'Ё', image: '🐟', category: 'animals' },
+
+  // Ж
+  { id: 'zh1', word: 'ЖУК', syllables: ['ЖУК'], letter: 'Ж', image: '🐞', category: 'animals' },
+  { id: 'zh2', word: 'ЖИРАФ', syllables: ['ЖИ', 'РАФ'], letter: 'Ж', image: '🦒', category: 'animals' },
+  { id: 'zh3', word: 'ЖЕЛУДЬ', syllables: ['ЖЕ', 'ЛУДЬ'], letter: 'Ж', image: '🌰', category: 'nature' },
 
   // З
   { id: 'z1', word: 'ЗАЯЦ', syllables: ['ЗА', 'ЯЦ'], letter: 'З', image: '🐇', category: 'animals' },
@@ -38,6 +49,12 @@ export const WORDS: WordItem[] = [
   // И
   { id: 'i1', word: 'ИГЛА', syllables: ['ИГ', 'ЛА'], letter: 'И', image: '🧵', category: 'objects' },
   { id: 'i2', word: 'ИНДЮК', syllables: ['ИН', 'ДЮК'], letter: 'И', image: '🦃', category: 'animals' },
+  { id: 'i3', word: 'ИРИС', syllables: ['И', 'РИС'], letter: 'И', image: '🌸', category: 'nature' },
+
+  // Й
+  { id: 'jj1', word: 'ЙОГУРТ', syllables: ['ЙО', 'ГУРТ'], letter: 'Й', image: '🥛', category: 'food' },
+  { id: 'jj2', word: 'МАЙКА', syllables: ['МАЙ', 'КА'], letter: 'Й', image: '👕', category: 'objects' },
+  { id: 'jj3', word: 'ЗАЙКА', syllables: ['ЗАЙ', 'КА'], letter: 'Й', image: '🐇', category: 'animals' },
 
   // К
   { id: 'k1', word: 'КОТ', syllables: ['КОТ'], letter: 'К', image: '🐱', category: 'animals' },
@@ -56,10 +73,13 @@ export const WORDS: WordItem[] = [
 
   // Н
   { id: 'n1', word: 'НОРКА', syllables: ['НОР', 'КА'], letter: 'Н', image: '🦦', category: 'animals' },
+  { id: 'n2', word: 'НОЧЬ', syllables: ['НОЧЬ'], letter: 'Н', image: '🌙', category: 'nature' },
+  { id: 'n3', word: 'НИТКА', syllables: ['НИТ', 'КА'], letter: 'Н', image: '🧵', category: 'objects' },
 
   // О
   { id: 'o1', word: 'ОБЕЗЬЯНА', syllables: ['О', 'БЕЗ', 'ЬЯ', 'НА'], letter: 'О', image: '🐒', category: 'animals' },
   { id: 'o2', word: 'ОБЛАКО', syllables: ['ОБ', 'ЛА', 'КО'], letter: 'О', image: '☁️', category: 'nature' },
+  { id: 'o3', word: 'ОСЁЛ', syllables: ['О', 'СЁЛ'], letter: 'О', image: '🫏', category: 'animals' },
 
   // П
   { id: 'p1', word: 'ПЕТУХ', syllables: ['ПЕ', 'ТУХ'], letter: 'П', image: '🐓', category: 'animals' },
@@ -84,15 +104,22 @@ export const WORDS: WordItem[] = [
   // У
   { id: 'u1', word: 'УТКА', syllables: ['УТ', 'КА'], letter: 'У', image: '🦆', category: 'animals' },
   { id: 'u2', word: 'УЛИТКА', syllables: ['У', 'ЛИТ', 'КА'], letter: 'У', image: '🐌', category: 'animals' },
+  { id: 'u3', word: 'УШИ', syllables: ['У', 'ШИ'], letter: 'У', image: '👂', category: 'objects' },
 
   // Ф
   { id: 'f1', word: 'ФЛАМИНГО', syllables: ['ФЛА', 'МИН', 'ГО'], letter: 'Ф', image: '🦩', category: 'animals' },
+  { id: 'f2', word: 'ФОНТАН', syllables: ['ФОН', 'ТАН'], letter: 'Ф', image: '⛲', category: 'objects' },
+  { id: 'f3', word: 'ФЛАГ', syllables: ['ФЛАГ'], letter: 'Ф', image: '🚩', category: 'objects' },
 
   // Х
   { id: 'h1', word: 'ХОМЯК', syllables: ['ХО', 'МЯК'], letter: 'Х', image: '🐹', category: 'animals' },
+  { id: 'h2', word: 'ХЛЕБ', syllables: ['ХЛЕБ'], letter: 'Х', image: '🍞', category: 'food' },
+  { id: 'h3', word: 'ХВОСТ', syllables: ['ХВОСТ'], letter: 'Х', image: '🦊', category: 'animals' },
 
   // Ц
   { id: 'ts1', word: 'ЦЫПЛЁНОК', syllables: ['ЦЫП', 'ЛЁ', 'НОК'], letter: 'Ц', image: '🐥', category: 'animals' },
+  { id: 'ts2', word: 'ЦВЕТОК', syllables: ['ЦВЕ', 'ТОК'], letter: 'Ц', image: '🌸', category: 'nature' },
+  { id: 'ts3', word: 'ЦАПЛЯ', syllables: ['ЦАП', 'ЛЯ'], letter: 'Ц', image: '🦢', category: 'animals' },
 
   // Ч
   { id: 'ch1', word: 'ЧЕРЕПАХА', syllables: ['ЧЕ', 'РЕ', 'ПА', 'ХА'], letter: 'Ч', image: '🐢', category: 'animals' },
@@ -104,12 +131,33 @@ export const WORDS: WordItem[] = [
 
   // Щ
   { id: 'shh1', word: 'ЩУКА', syllables: ['ЩУ', 'КА'], letter: 'Щ', image: '🐠', category: 'animals' },
+  { id: 'shh2', word: 'ЩЕНОК', syllables: ['ЩЕ', 'НОК'], letter: 'Щ', image: '🐶', category: 'animals' },
+  { id: 'shh3', word: 'ЩЁКИ', syllables: ['ЩЁ', 'КИ'], letter: 'Щ', image: '😊', category: 'objects' },
+
+  // Ъ (слова с твёрдым знаком — буква стоит в середине)
+  { id: 'hrd1', word: 'ПОДЪЕЗД', syllables: ['ПОДЪ', 'ЕЗД'], letter: 'Ъ', image: '🏠', category: 'objects' },
+  { id: 'hrd2', word: 'ОБЪЕКТ', syllables: ['ОБЪ', 'ЕКТ'], letter: 'Ъ', image: '🏗️', category: 'objects' },
+  { id: 'hrd3', word: 'СЪЕЗД', syllables: ['СЪЕЗД'], letter: 'Ъ', image: '🎉', category: 'objects' },
+
+  // Ы (буква стоит в середине/конце)
+  { id: 'yy1', word: 'СЫР', syllables: ['СЫР'], letter: 'Ы', image: '🧀', category: 'food' },
+  { id: 'yy2', word: 'РЫБ', syllables: ['РЫБ'], letter: 'Ы', image: '🐟', category: 'animals' },
+  { id: 'yy3', word: 'ДЫМ', syllables: ['ДЫМ'], letter: 'Ы', image: '🏭', category: 'objects' },
+
+  // Ь (слова с мягким знаком — буква стоит в середине/конце)
+  { id: 'sft1', word: 'КОНЬ', syllables: ['КОНЬ'], letter: 'Ь', image: '🐎', category: 'animals' },
+  { id: 'sft2', word: 'МЕДВЕДЬ', syllables: ['МЕД', 'ВЕДЬ'], letter: 'Ь', image: '🐻', category: 'animals' },
+  { id: 'sft3', word: 'ПАЛЬТО', syllables: ['ПАЛЬ', 'ТО'], letter: 'Ь', image: '🧥', category: 'objects' },
 
   // Э
   { id: 'eh1', word: 'ЭКСКАВАТОР', syllables: ['ЭКС', 'КА', 'ВА', 'ТОР'], letter: 'Э', image: '🚜', category: 'objects' },
+  { id: 'eh2', word: 'ЭМУ', syllables: ['Э', 'МУ'], letter: 'Э', image: '🦤', category: 'animals' },
+  { id: 'eh3', word: 'ЭТАЖ', syllables: ['Э', 'ТАЖ'], letter: 'Э', image: '🏢', category: 'objects' },
 
   // Ю
   { id: 'yu1', word: 'ЮЛА', syllables: ['Ю', 'ЛА'], letter: 'Ю', image: '🌀', category: 'objects' },
+  { id: 'yu2', word: 'ЮГ', syllables: ['ЮГ'], letter: 'Ю', image: '☀️', category: 'nature' },
+  { id: 'yu3', word: 'ЮБКА', syllables: ['ЮБ', 'КА'], letter: 'Ю', image: '👗', category: 'objects' },
 
   // Я
   { id: 'ya1', word: 'ЯБЛОКО', syllables: ['ЯБ', 'ЛО', 'КО'], letter: 'Я', image: '🍎', category: 'food' },
