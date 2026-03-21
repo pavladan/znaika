@@ -7,6 +7,7 @@ export default function App() {
   return (
     <Routes>
       <Route path="/" element={<HomePage />} />
+      <Route path="/learn-alphabet" element={<HomePage />} />
       <Route path="/game/:id" element={<GamePage />} />
       <Route path="/alphabet/:letter" element={<LetterPage />} />
       <Route path="*" element={<HomePage />} />
