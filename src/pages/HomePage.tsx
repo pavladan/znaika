@@ -147,8 +147,8 @@ function AlphabetGrid({ }: { progress: AlphabetProgress }) {
                        aspect-square cursor-pointer select-none transition-transform
                        active:scale-95"
             style={{
-              background: isDone ? item.bgColor : hasProgress ? item.bgColor + 'AA' : '#FFFFFF',
-              border: `2px solid ${hasProgress ? item.color : '#E5E7EB'}`,
+              background: isDone ? item.bgColor : hasProgress ? item.bgColor + 'AA' : item.bgColor + '66',
+              border: `2px solid ${hasProgress ? item.color : item.color + '88'}`,
               boxShadow: hasProgress
                 ? `0 3px 12px ${item.color}44`
                 : '0 1px 4px #0001',
@@ -161,7 +161,7 @@ function AlphabetGrid({ }: { progress: AlphabetProgress }) {
               className="font-extrabold leading-none"
               style={{
                 fontSize: 'clamp(1.5rem, 5vw, 2.2rem)',
-                color: hasProgress ? item.color : '#374151',
+                color: hasProgress ? item.color : item.color + 'BB',
               }}
             >
               {item.letter}

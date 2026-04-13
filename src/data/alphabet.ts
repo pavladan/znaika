@@ -78,7 +78,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Б', letterLower: 'б', phonetic: '[Б]',
-    color: '#8E24AA', bgColor: '#F3E5F5', emoji: '🍌',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🍌',
     syllables: ['БА', 'БО', 'БУ', 'БЫ', 'БИ', 'БЕ', 'БЁ', 'БЮ', 'БЯ', 'АБ', 'ОБ'],
     sentences: [
       { text: 'Бабочка села на цветок.', emoji: '🦋', words: ['Бабочка', 'села', 'на', 'цветок.'] },
@@ -98,7 +98,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Г', letterLower: 'г', phonetic: '[Г]',
-    color: '#43A047', bgColor: '#E8F5E9', emoji: '🍄',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🍄',
     syllables: ['ГА', 'ГО', 'ГУ', 'ГЫ', 'ГИ', 'ГЕ', 'ГЁ', 'ГЮ', 'ГЯ', 'АГ', 'ОГ'],
     sentences: [
       { text: 'Гриб растёт в лесу.', emoji: '🍄', words: ['Гриб', 'растёт', 'в', 'лесу.'] },
@@ -108,7 +108,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Д', letterLower: 'д', phonetic: '[Д]',
-    color: '#FB8C00', bgColor: '#FFF3E0', emoji: '🏠',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🏠',
     syllables: ['ДА', 'ДО', 'ДУ', 'ДЫ', 'ДИ', 'ДЕ', 'ДЁ', 'ДЮ', 'ДЯ', 'АД', 'ОД'],
     sentences: [
       { text: 'Дом стоит у реки.', emoji: '🏠', words: ['Дом', 'стоит', 'у', 'реки.'] },
@@ -118,7 +118,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Е', letterLower: 'е', phonetic: '[ЙЭ]',
-    color: '#00897B', bgColor: '#E0F2F1', emoji: '🌲',
+    color: '#EC407A', bgColor: '#FCE4EC', emoji: '🌲',
     syllables: ['ЕА', 'ЕУ', 'ЕО', 'ЕИ', 'ЕЯ', 'ЕЮ'],
     sentences: [
       { text: 'Ель стоит в лесу.', emoji: '🌲', words: ['Ель', 'стоит', 'в', 'лесу.'] },
@@ -128,7 +128,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Ё', letterLower: 'ё', phonetic: '[ЙО]',
-    color: '#5E35B1', bgColor: '#EDE7F6', emoji: '🦔',
+    color: '#EC407A', bgColor: '#FCE4EC', emoji: '🦔',
     syllables: ['ЁЖ', 'ЁЛ', 'ЁА', 'ЁУ', 'ЁИ'],
     sentences: [
       { text: 'Ёжик нашёл грибок.', emoji: '🦔', words: ['Ёжик', 'нашёл', 'грибок.'] },
@@ -138,7 +138,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Ж', letterLower: 'ж', phonetic: '[Ж]',
-    color: '#F4511E', bgColor: '#FBE9E7', emoji: '🐞',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🐞',
     syllables: ['ЖА', 'ЖО', 'ЖУ', 'ЖИ', 'ЖЕ', 'АЖ', 'ОЖ', 'УЖ'],
     sentences: [
       { text: 'Жук летит над цветком.', emoji: '🐞', words: ['Жук', 'летит', 'над', 'цветком.'] },
@@ -148,7 +148,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'З', letterLower: 'з', phonetic: '[З]',
-    color: '#039BE5', bgColor: '#E1F5FE', emoji: '🐇',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🐇',
     syllables: ['ЗА', 'ЗО', 'ЗУ', 'ЗЫ', 'ЗИ', 'ЗЕ', 'ЗЁ', 'ЗЮ', 'ЗЯ', 'АЗ', 'ОЗ'],
     sentences: [
       { text: 'Заяц бежит по лесу.', emoji: '🐇', words: ['Заяц', 'бежит', 'по', 'лесу.'] },
@@ -158,7 +158,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'И', letterLower: 'и', phonetic: '[И]',
-    color: '#3949AB', bgColor: '#E8EAF6', emoji: '🧵',
+    color: '#EC407A', bgColor: '#FCE4EC', emoji: '🧵',
     syllables: ['ИА', 'ИУ', 'ИО', 'ИЭ', 'ИЯ', 'ИЮ'],
     sentences: [
       { text: 'Игла острая и тонкая.', emoji: '🧵', words: ['Игла', 'острая', 'и', 'тонкая.'] },
@@ -168,7 +168,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Й', letterLower: 'й', phonetic: '[Й]',
-    color: '#00ACC1', bgColor: '#E0F7FA', emoji: '🥛',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🥛',
     syllables: ['ЙА', 'ЙО', 'ЙУ', 'ЙИ', 'ЙЭ', 'АЙ', 'ОЙ', 'УЙ'],
     sentences: [
       { text: 'Йогурт вкусный и полезный.', emoji: '🥛', words: ['Йогурт', 'вкусный', 'и', 'полезный.'] },
@@ -178,7 +178,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'К', letterLower: 'к', phonetic: '[К]',
-    color: '#E91E63', bgColor: '#FCE4EC', emoji: '🐱',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🐱',
     syllables: ['КА', 'КО', 'КУ', 'КЫ', 'КИ', 'КЕ', 'КЁ', 'КЮ', 'КЯ', 'АК', 'ОК'],
     sentences: [
       { text: 'Кот спит на диване.', emoji: '🐱', words: ['Кот', 'спит', 'на', 'диване.'] },
@@ -188,7 +188,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Л', letterLower: 'л', phonetic: '[Л]',
-    color: '#7CB342', bgColor: '#F1F8E9', emoji: '🦁',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🦁',
     syllables: ['ЛА', 'ЛО', 'ЛУ', 'ЛЫ', 'ЛИ', 'ЛЕ', 'ЛЁ', 'ЛЮ', 'ЛЯ', 'АЛ', 'ОЛ'],
     sentences: [
       { text: 'Лев рычит в зоопарке.', emoji: '🦁', words: ['Лев', 'рычит', 'в', 'зоопарке.'] },
@@ -198,7 +198,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'М', letterLower: 'м', phonetic: '[М]',
-    color: '#6D4C41', bgColor: '#EFEBE9', emoji: '🐻',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🐻',
     syllables: ['МА', 'МО', 'МУ', 'МЫ', 'МИ', 'МЕ', 'МЁ', 'МЮ', 'МЯ', 'АМ', 'ОМ'],
     sentences: [
       { text: 'Мишка любит мёд.', emoji: '🐻', words: ['Мишка', 'любит', 'мёд.'] },
@@ -208,7 +208,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Н', letterLower: 'н', phonetic: '[Н]',
-    color: '#546E7A', bgColor: '#ECEFF1', emoji: '🦦',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🦦',
     syllables: ['НА', 'НО', 'НУ', 'НЫ', 'НИ', 'НЕ', 'НЁ', 'НЮ', 'НЯ', 'АН', 'ОН'],
     sentences: [
       { text: 'Норка живёт у воды.', emoji: '🦦', words: ['Норка', 'живёт', 'у', 'воды.'] },
@@ -218,7 +218,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'О', letterLower: 'о', phonetic: '[О]',
-    color: '#FF6F00', bgColor: '#FFF8E1', emoji: '🐒',
+    color: '#E53935', bgColor: '#FFEBEE', emoji: '🐒',
     syllables: ['ОА', 'ОУ', 'ОИ', 'ОЭ', 'ОЯ', 'ОЮ'],
     sentences: [
       { text: 'Обезьяна ест банан.', emoji: '🐒', words: ['Обезьяна', 'ест', 'банан.'] },
@@ -228,7 +228,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'П', letterLower: 'п', phonetic: '[П]',
-    color: '#D81B60', bgColor: '#FCE4EC', emoji: '🐓',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🐓',
     syllables: ['ПА', 'ПО', 'ПУ', 'ПЫ', 'ПИ', 'ПЕ', 'ПЁ', 'ПЮ', 'ПЯ', 'АП', 'ОП'],
     sentences: [
       { text: 'Петух кричит утром.', emoji: '🐓', words: ['Петух', 'кричит', 'утром.'] },
@@ -238,7 +238,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Р', letterLower: 'р', phonetic: '[Р]',
-    color: '#C62828', bgColor: '#FFEBEE', emoji: '🐟',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🐟',
     syllables: ['РА', 'РО', 'РУ', 'РЫ', 'РИ', 'РЕ', 'РЁ', 'РЮ', 'РЯ', 'АР', 'ОР'],
     sentences: [
       { text: 'Рыба плавает в реке.', emoji: '🐟', words: ['Рыба', 'плавает', 'в', 'реке.'] },
@@ -248,7 +248,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'С', letterLower: 'с', phonetic: '[С]',
-    color: '#00838F', bgColor: '#E0F7FA', emoji: '🐘',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🐘',
     syllables: ['СА', 'СО', 'СУ', 'СЫ', 'СИ', 'СЕ', 'СЁ', 'СЮ', 'СЯ', 'АС', 'ОС'],
     sentences: [
       { text: 'Слон большой и добрый.', emoji: '🐘', words: ['Слон', 'большой', 'и', 'добрый.'] },
@@ -258,7 +258,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Т', letterLower: 'т', phonetic: '[Т]',
-    color: '#1565C0', bgColor: '#E3F2FD', emoji: '🐯',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🐯',
     syllables: ['ТА', 'ТО', 'ТУ', 'ТЫ', 'ТИ', 'ТЕ', 'ТЁ', 'ТЮ', 'ТЯ', 'АТ', 'ОТ'],
     sentences: [
       { text: 'Тигр быстро бежит.', emoji: '🐯', words: ['Тигр', 'быстро', 'бежит.'] },
@@ -268,7 +268,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'У', letterLower: 'у', phonetic: '[У]',
-    color: '#AD1457', bgColor: '#FCE4EC', emoji: '🦆',
+    color: '#E53935', bgColor: '#FFEBEE', emoji: '🦆',
     syllables: ['УА', 'УИ', 'УО', 'УЭ', 'УЯ', 'УЮ'],
     sentences: [
       { text: 'Утка плывёт по пруду.', emoji: '🦆', words: ['Утка', 'плывёт', 'по', 'пруду.'] },
@@ -278,7 +278,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Ф', letterLower: 'ф', phonetic: '[Ф]',
-    color: '#6A1B9A', bgColor: '#F3E5F5', emoji: '🦩',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🦩',
     syllables: ['ФА', 'ФО', 'ФУ', 'ФЫ', 'ФИ', 'ФЕ', 'АФ', 'ОФ', 'УФ'],
     sentences: [
       { text: 'Фламинго стоит на одной ноге.', emoji: '🦩', words: ['Фламинго', 'стоит', 'на', 'одной', 'ноге.'] },
@@ -288,7 +288,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Х', letterLower: 'х', phonetic: '[Х]',
-    color: '#558B2F', bgColor: '#F1F8E9', emoji: '🐹',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🐹',
     syllables: ['ХА', 'ХО', 'ХУ', 'ХЫ', 'ХИ', 'ХЕ', 'АХ', 'ОХ', 'УХ'],
     sentences: [
       { text: 'Хомяк прячет зерно.', emoji: '🐹', words: ['Хомяк', 'прячет', 'зерно.'] },
@@ -298,7 +298,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Ц', letterLower: 'ц', phonetic: '[Ц]',
-    color: '#00695C', bgColor: '#E0F2F1', emoji: '🐥',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🐥',
     syllables: ['ЦА', 'ЦО', 'ЦУ', 'ЦЫ', 'ЦЕ', 'АЦ', 'ОЦ', 'УЦ'],
     sentences: [
       { text: 'Цыплёнок вышел из яйца.', emoji: '🐥', words: ['Цыплёнок', 'вышел', 'из', 'яйца.'] },
@@ -308,7 +308,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Ч', letterLower: 'ч', phonetic: '[Ч]',
-    color: '#4527A0', bgColor: '#EDE7F6', emoji: '🐢',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🐢',
     syllables: ['ЧА', 'ЧО', 'ЧУ', 'ЧИ', 'ЧЕ', 'АЧ', 'ОЧ', 'УЧ'],
     sentences: [
       { text: 'Черепаха ползёт медленно.', emoji: '🐢', words: ['Черепаха', 'ползёт', 'медленно.'] },
@@ -318,7 +318,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Ш', letterLower: 'ш', phonetic: '[Ш]',
-    color: '#E65100', bgColor: '#FBE9E7', emoji: '🧢',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🧢',
     syllables: ['ША', 'ШО', 'ШУ', 'ШИ', 'ШЕ', 'АШ', 'ОШ', 'УШ'],
     sentences: [
       { text: 'Шапка лежит на полке.', emoji: '🧢', words: ['Шапка', 'лежит', 'на', 'полке.'] },
@@ -328,7 +328,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Щ', letterLower: 'щ', phonetic: '[Щ]',
-    color: '#2E7D32', bgColor: '#E8F5E9', emoji: '🐠',
+    color: '#1E88E5', bgColor: '#E3F2FD', emoji: '🐠',
     syllables: ['ЩА', 'ЩО', 'ЩУ', 'ЩИ', 'ЩЕ', 'АЩ', 'ОЩ', 'УЩ'],
     sentences: [
       { text: 'Щука плавает в реке.', emoji: '🐠', words: ['Щука', 'плавает', 'в', 'реке.'] },
@@ -338,7 +338,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Ъ', letterLower: 'ъ', phonetic: '—',
-    color: '#757575', bgColor: '#F5F5F5', emoji: '📖',
+    color: '#F9A825', bgColor: '#FFFDE7', emoji: '📖',
     syllables: [],
     sentences: [
       { text: 'Подъезд дома чистый.', emoji: '🏠', words: ['Подъезд', 'дома', 'чистый.'] },
@@ -350,7 +350,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Ы', letterLower: 'ы', phonetic: '[Ы]',
-    color: '#455A64', bgColor: '#ECEFF1', emoji: '🧀',
+    color: '#E53935', bgColor: '#FFEBEE', emoji: '🧀',
     syllables: ['ЫА', 'ЫО', 'ЫУ', 'ЫИ', 'ЫЭ'],
     sentences: [
       { text: 'Сыр жёлтый и вкусный.', emoji: '🧀', words: ['Сыр', 'жёлтый', 'и', 'вкусный.'] },
@@ -360,7 +360,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Ь', letterLower: 'ь', phonetic: '—',
-    color: '#8D6E63', bgColor: '#EFEBE9', emoji: '📝',
+    color: '#F9A825', bgColor: '#FFFDE7', emoji: '📝',
     syllables: [],
     sentences: [
       { text: 'Конь бежит по полю.', emoji: '🐎', words: ['Конь', 'бежит', 'по', 'полю.'] },
@@ -372,7 +372,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Э', letterLower: 'э', phonetic: '[Э]',
-    color: '#F57F17', bgColor: '#FFFDE7', emoji: '🚜',
+    color: '#E53935', bgColor: '#FFEBEE', emoji: '🚜',
     syllables: ['ЭА', 'ЭУ', 'ЭО', 'ЭИ', 'ЭЯ'],
     sentences: [
       { text: 'Экскаватор роет яму.', emoji: '🚜', words: ['Экскаватор', 'роет', 'яму.'] },
@@ -382,7 +382,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Ю', letterLower: 'ю', phonetic: '[ЙУ]',
-    color: '#0097A7', bgColor: '#E0F7FA', emoji: '🌀',
+    color: '#EC407A', bgColor: '#FCE4EC', emoji: '🌀',
     syllables: ['ЮА', 'ЮО', 'ЮИ', 'ЮЭ', 'ЮЯ'],
     sentences: [
       { text: 'Юла крутится быстро.', emoji: '🌀', words: ['Юла', 'крутится', 'быстро.'] },
@@ -392,7 +392,7 @@ export const ALPHABET: LetterData[] = [
   },
   {
     letter: 'Я', letterLower: 'я', phonetic: '[ЙА]',
-    color: '#B71C1C', bgColor: '#FFEBEE', emoji: '🍎',
+    color: '#EC407A', bgColor: '#FCE4EC', emoji: '🍎',
     syllables: ['ЯА', 'ЯО', 'ЯУ', 'ЯИ', 'ЯЭ'],
     sentences: [
       { text: 'Яблоко красное и сладкое.', emoji: '🍎', words: ['Яблоко', 'красное', 'и', 'сладкое.'] },
